@@ -1,5 +1,3 @@
-# **CampusExplorer Tutorial**
-
 ## **Overview**
 
 Welcome to the CampusExplorer tutorial! In this tutorial, we'll guide you through the process of building a mobile application that enhances the experience of navigating and exploring the campus of Grand Valley State University (GVSU). 
