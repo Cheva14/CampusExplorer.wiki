@@ -22,54 +22,51 @@ To follow this tutorial, ensure you have the following software installed on you
 
 You can download and install Android Studio from the [official website](https://developer.android.com/studio).
 
-## **Step-by-step Coding Instructions**
-
-### **1. Set up your development environment**
+## **Step-by-step Set-Up Instructions**
 
 - Clone this repository.
 - Open Android Studio and open the project. _(Folder called CampusExplorer or CampusExplorer-main)_
-- Set up Firebase Authentication and Firestore database for your project.
+- Follow any upgrade or update instructions from Android Studio
+- Run the project in an Emulator with Android 28 or greater.
 
-### **2. Integrate Google Maps**
+## **How the program works**
 
-- Obtain a Google Maps API key from the Google Cloud Console.
-- Add the Google Maps Android API dependency to your `build.gradle` file.
-- Configure the API key in your `AndroidManifest.xml` file.
+### **1. Integrates Google API**
 
-### **3. Display a map**
+- Obtains a Google Maps API key from the Google Cloud Console.
+- Adds the Google Maps Android API dependency to your `build.gradle` file.
+- Configures the API key in your `AndroidManifest.xml` file.
 
-- Use the `MapFragment` in your layout XML file to display the map.
-- Obtain a reference to the `GoogleMap` object and configure it.
+### **2. Displays a map**
 
-### **4. Request location updates**
+- Uses the `MapFragment` in your layout XML file to display the map.
+- Obtains a reference to the `GoogleMap` object and configure it.
 
-- Use the Fused Location Provider API to request location updates from the device.
-- Implement the necessary callbacks to handle location updates.
+### **3. Requests location updates**
 
-### **5. Draw on the map**
+- Uses the Fused Location Provider API to request location updates from the device.
+- Implements the necessary callbacks to handle location updates.
 
-- As the user moves, update the map to highlight the areas they've explored.
-- Utilize the Google Maps Android API to draw shapes or markers on the map.
+### **4. Draws on the map**
 
-### **6. Display place information**
+- As the user moves, updates the map to highlight the areas they've explored.
+- Utilizes the Google Maps Android API to draw circles on the map.
 
-- Use the Places API to retrieve information about nearby places.
-- Display this information in a separate view when the user is near a point of interest.
+### **5. Displays place information**
 
-### **7. Handle user interaction**
+- Uses the Places API to retrieve information about nearby places.
+- Displays this information in a separate view when the user is near a point of interest.
 
-- Implement logic to handle user interactions, such as tapping on a place to view more information about it.
+### **6. Integrates Firebase**
 
-### **8. Integrate Firebase**
-
-- Implement Firebase Authentication to handle user profiles.
-- Use Firestore database to store user data like explored locations.
+- Implements Firebase Authentication to handle user profiles.
+- Uses Firestore database to store user data like explored locations.
 
 ## **Further Discussion/Conclusions**
 
-Congratulations! You've successfully built CampusExplorer, a mobile app for navigating and exploring the GVSU campus. As you continue your development journey, consider exploring alternative approaches such as using third-party components for mapping or incorporating additional features like indoor navigation. 
+CampusExplorer is a mobile app for navigating and exploring the GVSU campus. As you continue your development journey, consider exploring alternative approaches such as using third-party components for mapping or incorporating additional features like indoor navigation. 
 
-For further study, refer to the official documentation of Google Maps Android API and Firebase SDK. You can find the complete source code of this project on [GitHub](https://github.com/yourusername/CampusExplorer).
+For further study, refer to the official documentation of Google Maps Android API and Firebase SDK. You can find the complete source code of this project on [GitHub](https://github.com/Cheva14/CampusExplorer).
 
 ## **See Also Section**
 
