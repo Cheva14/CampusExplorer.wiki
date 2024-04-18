@@ -2,7 +2,7 @@
 
 ## **Overview**
 
-Welcome to the CampusExplorer tutorial! In this tutorial, we'll guide you through the process of building a mobile application that enhances the experience of navigating and exploring the campus of Grand Valley State University (GVSU). 
+Welcome to the CampusExplorer tutorial! In this tutorial, we'll guide you through the process of setting up a mobile application that enhances the experience of navigating and exploring the campus of Grand Valley State University (GVSU). 
 
 CampusExplorer leverages real-time location tracking, exploration tracking, and point of interest information to provide users with a seamless navigation experience on the GVSU campus. The app is designed for Android devices and utilizes Google Maps Android API, Firebase Authentication, and Firestore database for implementation.
 
@@ -20,13 +20,14 @@ To follow this tutorial, ensure you have the following software installed on you
 - Google Play services SDK
 - Firebase SDK
 
-You can download and install Android Studio from the [official website](https://developer.android.com/studio). Additionally, follow the instructions on the [Firebase website](https://firebase.google.com/docs/android/setup) to set up Firebase for your project.
+You can download and install Android Studio from the [official website](https://developer.android.com/studio).
 
 ## **Step-by-step Coding Instructions**
 
 ### **1. Set up your development environment**
 
-- Open Android Studio and create a new project.
+- Clone this repository.
+- Open Android Studio and open the project. _(Folder called CampusExplorer or CampusExplorer-main)_
 - Set up Firebase Authentication and Firestore database for your project.
 
 ### **2. Integrate Google Maps**
